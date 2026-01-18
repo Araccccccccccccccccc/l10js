@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Search and Replace</h1>
+    <p id="r1"></p>
+    <p id="r2"></p>
+    <script>
+        let str="I am a student of class 8";
+        let newStr = str.replace("student","boy");
+        document.getElementById("r1").innerHTML=str;
+        document.getElementById("r2").innerHTML = newStr;
+        var pos=str.search("student");
+        document.getElementById("r2").innerHTML += " The position of the word 'student' is: " + pos;
+    </script>
+        
+    
+</body>
+</html>
